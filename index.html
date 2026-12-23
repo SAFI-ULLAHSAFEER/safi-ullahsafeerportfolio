@@ -668,6 +668,104 @@
       letter-spacing: 0.08em;
     }
 
+    /* ── HIGHLIGHTS ── */
+    .highlights-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .highlight-card {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 2rem;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      transition: all 0.3s;
+    }
+
+    .highlight-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--glow);
+      transform: translateY(-4px);
+    }
+
+    .highlight-card img {
+      width: 100%;
+      height: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+      background: #fff;
+    }
+
+    .highlight-tag {
+      display: inline-block;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent2);
+      border: 1px solid rgba(255,107,53,0.3);
+      padding: 0.25rem 0.7rem;
+      border-radius: 100px;
+      margin-bottom: 0.9rem;
+      background: rgba(255,107,53,0.05);
+    }
+
+    .highlight-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.7rem;
+    }
+
+    .highlight-desc {
+      font-size: 0.875rem;
+      color: #94a3b8;
+      line-height: 1.8;
+      margin-bottom: 0.9rem;
+    }
+
+    .highlight-quote {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--accent);
+      line-height: 1.7;
+      border-left: 2px solid var(--accent);
+      padding-left: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .highlight-meta {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.62rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      line-height: 1.7;
+      word-break: break-word;
+    }
+
+    .highlight-link {
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .highlight-link:hover { color: var(--accent2); }
+
     /* ── CONTACT ── */
     #contact {
       text-align: center;
@@ -758,6 +856,8 @@
       .hero-bio { margin: 0 auto 2.5rem; }
       section { padding: 4rem 2rem; }
       #about { grid-template-columns: 1fr; gap: 3rem; }
+      .highlight-card { grid-template-columns: 1fr; gap: 1.25rem; }
+      .highlight-card img { max-height: 220px; }
       #contact { padding: 4rem 2rem; }
     }
   </style>
@@ -772,6 +872,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#highlights">Highlights</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -819,7 +920,7 @@
         I'm a DevOps &amp; Cloud Engineer with 2 years of experience across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. I build reliable, cost-efficient, and scalable cloud systems — from multi-AZ network design to automated, containerized deployments.
       </p>
       <p style="color:#94a3b8; font-size:0.95rem; line-height:1.9;">
-        I lead the AWS Cloud Club at MUST, the first of its kind in Mirpur, growing a 500+ member community and supporting peers through AWS certification paths. I bring the same ownership to engineering teams: repeatable automation, clear documentation, and measurable outcomes.
+        I lead the AWS Student Builder Group at MUST, the first of its kind in Mirpur, growing a 500+ member community and supporting peers through AWS certification paths. I bring the same ownership to engineering teams: repeatable automation, clear documentation, and measurable outcomes.
       </p>
     </div>
     <div class="about-stats fade-in">
@@ -829,7 +930,7 @@
       </div>
       <div class="stat-card">
         <span class="num">500+</span>
-        <span class="label">Members in AWS Club</span>
+        <span class="label">Members in Student Builder Group</span>
       </div>
       <div class="stat-card">
         <span class="num">10K+</span>
@@ -837,7 +938,7 @@
       </div>
       <div class="stat-card">
         <span class="num">1st</span>
-        <span class="label">AWS Club in Mirpur</span>
+        <span class="label">Student Builder Group in Mirpur</span>
       </div>
     </div>
   </section>
@@ -909,11 +1010,11 @@
       </div>
       <div class="timeline-item">
         <div class="timeline-period">Mar 2023 – Present</div>
-        <div class="timeline-role">Founder & Captain – AWS Cloud Club</div>
+        <div class="timeline-role">Founder & Captain – AWS Student Builder Group</div>
         <div class="timeline-org">Mirpur University of Science & Technology (MUST), AJK</div>
         <ul class="timeline-list">
-          <li>Founded the first AWS Cloud Club in Mirpur and grew it to a 500+ member community across Pakistan.</li>
-          <li>Earned AWS Certified Cloud Practitioner through the AWS Cloud Club initiative (fully funded).</li>
+          <li>Founded the first AWS Student Builder Group in Mirpur and grew it to a 500+ member community across Pakistan.</li>
+          <li>Earned AWS Certified Cloud Practitioner through the AWS Student Builder Group initiative (fully funded).</li>
           <li>Distributed 5 fully funded AWS Cloud Practitioner exam vouchers to top-performing members.</li>
           <li>Built a peer-to-peer learning framework supporting members through AWS certification paths.</li>
         </ul>
@@ -943,7 +1044,7 @@
         <div class="project-badge">Top Trending — AWS Builder Center</div>
         <div class="project-title">EduOBEAI</div>
         <p class="project-desc">
-          AI-powered SaaS platform automating Outcome-Based Education (OBE). Semifinalist among 10,000+ entries in the AWS #AIdeas competition. Maps CLOs to PLOs/PEOs, computes attainment, and generates accreditation-ready reports in real time.
+          AI-powered SaaS platform automating Outcome-Based Education (OBE). Top 300 semi-finalist among 10,000+ entries in the AWS #AIdeas competition. Maps CLOs to PLOs/PEOs, computes attainment, and generates accreditation-ready reports in real time.
         </p>
         <div class="project-tech">
           <span class="tech-pill">AWS EC2</span>
@@ -1032,9 +1133,56 @@
 
   <div class="full-divider"></div>
 
+  <!-- HIGHLIGHTS -->
+  <section id="highlights">
+    <p class="section-label fade-in">05 — Highlights</p>
+    <h2 class="section-title fade-in">Milestones &amp; Recognition</h2>
+    <div class="highlights-list">
+      <div class="highlight-card fade-in">
+        <img src="images/reinvent-abw-grant.jpg" alt="AWS re:Invent 2026 invitation letter and All Builders Welcome Grant confirmation email" />
+        <div>
+          <span class="highlight-tag">AWS re:Invent 2026 · All Builders Welcome Grant</span>
+          <div class="highlight-title">Student Participant — one of four builders selected from Pakistan</div>
+          <p class="highlight-desc">
+            Selected as a Student Participant for the AWS re:Invent 2026 All Builders Welcome (ABW) Grant by Amazon Web Services. AWS fully sponsored conference registration, round-trip airfare to Las Vegas, and hotel accommodation. Due to a U.S. visa refusal I could not attend in person, but being selected for a global AWS program remains a milestone I am proud of.
+          </p>
+          <p class="highlight-quote">“Your circumstances may define where you start, but your dedication defines how far you can go.”</p>
+          <div class="highlight-meta">Las Vegas, NV · Nov 30 – Dec 4, 2026 · Sponsored by AWS</div>
+        </div>
+      </div>
+
+      <div class="highlight-card fade-in">
+        <img src="images/aws-saa-certificate.jpg" alt="AWS Certified Solutions Architect – Associate certificate for Safi-Ullah Safeer" />
+        <div>
+          <span class="highlight-tag">AWS Certification</span>
+          <div class="highlight-title">AWS Certified Solutions Architect – Associate (SAA-C03)</div>
+          <p class="highlight-desc">
+            After preparing for and passing the SAA-C03 exam, building EduOBEAI as my Final Year Project connected AWS concepts with real-world implementation. The official AWS documentation proved to be the most valuable resource — the key takeaway: understand the concepts, read the documentation, and apply what you learn through hands-on projects.
+          </p>
+          <div class="highlight-meta">Issued Oct 28, 2026 · Valid through Oct 28, 2029 · Validation No. 2b72bc82a1d046249b96482d441c4ea0</div>
+          <a class="highlight-link" href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Validate credential →</a>
+        </div>
+      </div>
+
+      <div class="highlight-card fade-in">
+        <img src="images/aideas-top-300.jpg" alt="AWS 10,000 AIdeas competition Top 300 semi-finalist list showing safiullahsafeer" />
+        <div>
+          <span class="highlight-tag">AWS 10,000 AIdeas Competition · Top 300 Semi-Finalist</span>
+          <div class="highlight-title">EduOBEAI — Top 300 Semi-Finalist, moving to the judging round</div>
+          <p class="highlight-desc">
+            Progressed from Top 1,000 to Top 300 semi-finalists in the global 10,000 AIdeas competition by AWS with team members Muhammad Idrees and Moeed Rafique, completing the Building Phase and sharing the project on AWS Builder Center, where it is trending. EduOBEAI validates the vision that AI and AWS can transform Outcome-Based Education Systems — enabling real-time attainment tracking and accreditation-ready insights for developing regions.
+          </p>
+          <div class="highlight-meta">Team: Safi-Ullah Safeer · Muhammad Idrees · Moeed Rafique</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="full-divider"></div>
+
   <!-- CERTIFICATES -->
   <section id="certificates">
-    <p class="section-label fade-in">05 — Certifications</p>
+    <p class="section-label fade-in">06 — Certifications</p>
     <h2 class="section-title fade-in">Credentials</h2>
     <div class="certs-grid fade-in">
       <div class="cert-card">
@@ -1054,7 +1202,7 @@
       <div class="cert-card">
         <div class="cert-icon">🏅</div>
         <div>
-          <div class="cert-name">AWS Cloud Club Captain Badge</div>
+          <div class="cert-name">AWS Student Builder Group Captain Badge</div>
           <div class="cert-issuer">Amazon Web Services · Official Recognition</div>
         </div>
       </div>
@@ -1062,7 +1210,7 @@
         <div class="cert-icon">🎓</div>
         <div>
           <div class="cert-name">AWS Affiliation Certificate</div>
-          <div class="cert-issuer">AWS Cloud Club — Azad Kashmir Chapter</div>
+          <div class="cert-issuer">AWS Student Builder Group — Azad Kashmir Chapter</div>
         </div>
       </div>
     </div>
@@ -1072,7 +1220,7 @@
 
   <!-- CONTACT -->
   <section id="contact">
-    <p class="section-label fade-in">06 — Contact</p>
+    <p class="section-label fade-in">07 — Contact</p>
     <h2 class="section-title fade-in">Let's Connect</h2>
     <p class="fade-in" style="color:#94a3b8; max-width:500px; margin: 0 auto 2rem; font-size:0.95rem;">
       Open to DevOps roles, cloud projects, and collaboration. Drop a message and let's build something great together.
