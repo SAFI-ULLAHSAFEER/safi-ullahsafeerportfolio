@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Safi-Ullah Safeer | DevOps &amp; Cloud Engineer</title>
-  <meta name="description" content="Safi-Ullah Safeer — DevOps &amp; Cloud Engineer and AWS Certified Solutions Architect – Associate with 2 years of experience in AWS, Terraform, Docker, Kubernetes, Linux, and cloud automation." />
+  <meta name="description" content="Safi-Ullah Safeer — DevOps Engineer and AWS Certified Solutions Architect – Associate with 2 years of experience in AWS, Terraform, Docker, Kubernetes, CI/CD, monitoring, and cloud automation." />
   <meta property="og:title" content="Safi-Ullah Safeer | DevOps &amp; Cloud Engineer" />
-  <meta property="og:description" content="AWS Certified Solutions Architect – Associate · 2 years of hands-on experience in AWS, Terraform (IaC), Docker, Linux, and cloud automation." />
+  <meta property="og:description" content="AWS Certified Solutions Architect – Associate · 2 years of hands-on DevOps experience across AWS, Terraform, Kubernetes, CI/CD, observability, and cloud security." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2334d399'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0a'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='800' text-anchor='middle' fill='url(%23g)'%3ES%3C/text%3E%3C/svg%3E">
@@ -692,7 +692,7 @@
       .about-grid { grid-template-columns: 1fr; gap: 2.2rem; }
       .photo-frame { min-height: 0; aspect-ratio: 4 / 4.4; max-height: 540px; width: 100%; }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
-      .stack-grid { grid-template-columns: 1fr; }
+      .stack-grid { grid-template-columns: repeat(2, 1fr); }
       .arch-flow { grid-template-columns: 1fr; gap: 1.6rem; }
       .arch-layer:not(:last-child)::after { content: '↓'; right: 50%; top: auto; bottom: -1.4rem; transform: translateX(50%); }
       .pipe-grid { grid-template-columns: 1fr; }
@@ -706,6 +706,7 @@
       .hero { padding-left: 1.25rem; padding-right: 1.25rem; }
       .projects-grid { grid-template-columns: 1fr; }
       .project-card.featured .project-cover { height: 230px; }
+      .stack-grid { grid-template-columns: 1fr; }
       .highlight-card, .highlight-card.flip { grid-template-columns: 1fr; gap: 1.1rem; }
       .highlight-card.flip .hl-media { order: 0; }
       .highlight-card.flip .hl-body { order: 1; padding: 0.2rem 0.35rem 0.55rem; }
@@ -782,14 +783,14 @@
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-copy">
-      <div class="hero-badge reveal"><i></i> DevOps &amp; Cloud Engineer</div>
+      <div class="hero-badge reveal"><i></i> DevOps Engineer · 2+ Years Experience</div>
       <h1 class="reveal" style="--delay:.08s">
         Building
         <span class="accent">Scalable Cloud</span>
         <span class="sub">Infrastructure on AWS</span>
       </h1>
       <p class="hero-desc reveal" style="--delay:.16s">
-        I'm <strong>Safi-Ullah Safeer</strong>, an AWS Certified Solutions Architect – Associate with <strong>2 years of experience</strong> designing multi-AZ VPC networks, provisioning infrastructure with Terraform, and deploying containerized workloads with Docker, Kubernetes, and CI/CD.
+        I'm <strong>Safi-Ullah Safeer</strong>, an AWS Certified Solutions Architect – Associate with <strong>2 years of experience</strong> designing multi-AZ VPC networks, provisioning infrastructure with Terraform and Ansible, running containerized workloads on Docker and Kubernetes, and automating delivery with CI/CD, monitoring, and observability.
       </p>
       <div class="hero-cta reveal" style="--delay:.24s">
         <a href="#projects" class="btn btn-primary">
@@ -867,7 +868,7 @@
 
         <div class="glass-card about-card reveal" style="--delay:.1s">
           <p>
-            I'm a DevOps &amp; Cloud Engineer with <strong>2 years of experience</strong> across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. I build reliable, cost-efficient, and scalable cloud systems — from multi-AZ network design to automated, containerized deployments.
+            I'm a DevOps Engineer with <strong>2 years of experience</strong> across AWS infrastructure, Terraform and Ansible (IaC), Docker, Kubernetes, Linux, and cloud automation. I build reliable, secure, and cost-efficient AWS systems — from multi-AZ network design and IAM least-privilege access to automated CI/CD pipelines with monitoring and observability built in.
           </p>
           <p>
             I lead the <strong>AWS Student Builder Group at MUST</strong>, the first of its kind in Mirpur, growing a 500+ member community and supporting peers through AWS certification paths. I bring the same ownership to engineering teams: repeatable automation, clear documentation, and measurable outcomes.
@@ -924,7 +925,7 @@
         <span class="section-tag">Technologies</span>
         <h2 class="section-title">Tech Stack</h2>
         <span class="title-line"></span>
-        <p class="section-sub">Tools I use to design, automate, and ship reliable cloud infrastructure.</p>
+        <p class="section-sub">The full DevOps toolkit I use to design, automate, monitor, and secure reliable cloud infrastructure.</p>
       </div>
 
       <div class="stack-grid">
@@ -934,11 +935,13 @@
             <span class="tag">AWS EC2</span>
             <span class="tag">AWS S3</span>
             <span class="tag">AWS RDS</span>
+            <span class="tag">Amazon VPC</span>
             <span class="tag">Route 53</span>
             <span class="tag">Elastic Load Balancer</span>
             <span class="tag">CloudFront</span>
-            <span class="tag">Amazon VPC</span>
             <span class="tag">AWS Lambda</span>
+            <span class="tag">Amazon EBS</span>
+            <span class="tag">Auto Scaling</span>
           </div>
         </article>
         <article class="stack-card reveal" style="--delay:.1s">
@@ -949,21 +952,64 @@
             <span class="tag">Docker</span>
             <span class="tag">Docker Compose</span>
             <span class="tag">Kubernetes</span>
+            <span class="tag">Helm</span>
             <span class="tag">Jenkins</span>
+            <span class="tag">Jenkins Shared Libraries</span>
             <span class="tag">GitHub Actions</span>
             <span class="tag">Bash Scripting</span>
-            <span class="tag">Linux</span>
+            <span class="tag">Linux Administration</span>
+          </div>
+        </article>
+        <article class="stack-card reveal" style="--delay:.2s">
+          <div class="stack-head"><i></i><h3>Monitoring &amp; Observability</h3></div>
+          <div class="tags">
+            <span class="tag">Amazon CloudWatch</span>
+            <span class="tag">Prometheus</span>
+            <span class="tag">Grafana</span>
+            <span class="tag">AWS CloudTrail</span>
+            <span class="tag">Centralized Logging</span>
+            <span class="tag">Alerting &amp; Dashboards</span>
+            <span class="tag">Uptime Monitoring</span>
+            <span class="tag">Cost Monitoring</span>
+          </div>
+        </article>
+        <article class="stack-card reveal">
+          <div class="stack-head"><i></i><h3>Security &amp; Networking</h3></div>
+          <div class="tags">
+            <span class="tag">AWS IAM</span>
+            <span class="tag">Least-Privilege Policies</span>
+            <span class="tag">Security Groups &amp; NACLs</span>
+            <span class="tag">AWS WAF</span>
+            <span class="tag">AWS Secrets Manager</span>
+            <span class="tag">TLS / SSL &amp; Let's Encrypt</span>
+            <span class="tag">SSH Hardening</span>
+            <span class="tag">VPC Design &amp; Subnetting</span>
+          </div>
+        </article>
+        <article class="stack-card reveal" style="--delay:.1s">
+          <div class="stack-head"><i></i><h3>Databases &amp; Storage</h3></div>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">MariaDB</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Amazon RDS</span>
+            <span class="tag">Amazon S3</span>
+            <span class="tag">Backup &amp; Recovery</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Apache</span>
           </div>
         </article>
         <article class="stack-card reveal" style="--delay:.2s">
           <div class="stack-head"><i></i><h3>Languages &amp; Tools</h3></div>
           <div class="tags">
             <span class="tag">Python</span>
+            <span class="tag">Bash</span>
             <span class="tag">Groovy</span>
+            <span class="tag">HCL</span>
+            <span class="tag">TypeScript</span>
             <span class="tag">Git &amp; GitHub</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">MariaDB</span>
-            <span class="tag">Nginx</span>
+            <span class="tag">Jira</span>
+            <span class="tag">Agile / Scrum</span>
           </div>
         </article>
       </div>
@@ -1027,7 +1073,7 @@
             <li><span class="step-num">2</span><span><b>CI/CD pipeline triggers</b> via Jenkins or GitHub Actions</span></li>
             <li><span class="step-num">3</span><span><b>Terraform provisions</b> AWS infrastructure from code (IaC)</span></li>
             <li><span class="step-num">4</span><span><b>Docker images</b> built and deployed to containers / Kubernetes</span></li>
-            <li><span class="step-num">5</span><span><b>Monitoring, scaling</b> and serverless cost optimization</span></li>
+            <li><span class="step-num">5</span><span><b>Monitoring &amp; observability</b> with CloudWatch, Prometheus &amp; Grafana — alerting, scaling, and cost optimization</span></li>
           </ol>
         </div>
         <div class="pipe-side">
@@ -1035,6 +1081,8 @@
           <div class="mini-stat reveal" style="--delay:.12s"><b>Terraform</b><span>Infrastructure as Code end to end</span></div>
           <div class="mini-stat reveal" style="--delay:.18s"><b>Docker + K8s</b><span>Containerized, portable workloads</span></div>
           <div class="mini-stat reveal" style="--delay:.24s"><b>CI/CD</b><span>Jenkins &amp; GitHub Actions automation</span></div>
+          <div class="mini-stat reveal" style="--delay:.3s"><b>Observability</b><span>CloudWatch · Prometheus · Grafana</span></div>
+          <div class="mini-stat reveal" style="--delay:.36s"><b>Security</b><span>IAM least privilege, TLS &amp; secrets management</span></div>
         </div>
       </div>
     </div>
